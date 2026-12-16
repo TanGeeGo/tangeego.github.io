@@ -1,0 +1,64 @@
+---
+---
+<!-- _layouts/bib.html: one publication as a compact reference, links on the right -->
+{%- assign equal_list = entry.equal | split: ',' -%}
+{%- capture authors -%}
+  {%- for author in entry.author_array -%}
+    {%- assign last_clean = author.last | remove: "¶" | remove: "&" | remove: "*" | remove: "†" | remove: "^" -%}
+    {%- assign is_self = false -%}
+    {%- if site.scholar.last_name contains last_clean and site.scholar.first_name contains author.first -%}
+      {%- assign is_self = true -%}
+    {%- endif -%}
+    {%- assign idx = forloop.index | append: '' -%}
+    {%- assign mark = '' -%}
+    {%- if equal_list contains idx -%}{%- assign mark = mark | append: '<sup>†</sup>' -%}{%- endif -%}
+    {%- if author.last contains '*' -%}{%- assign mark = mark | append: '<sup>*</sup>' -%}{%- endif -%}
+    {%- unless forloop.first -%}, {% endunless -%}
+    {%- if is_self -%}<span class="self">{{ author.first }} {{ last_clean }}</span>{%- else -%}{{ author.first }} {{ last_clean }}{%- endif -%}{{ mark }}
+  {%- endfor -%}
+{%- endcapture -%}
+
+{%- assign proceedings = "inproceedings,incollection,inbook" | split: ',' -%}
+{%- assign arxiv_id = entry.arxiv | default: entry.eprint -%}
+{%- assign venue = '' -%}
+{%- if entry.type == "article" and entry.journal -%}{%- assign venue = entry.journal | prepend: '<em>' | append: '</em>' -%}
+{%- elsif proceedings contains entry.type and entry.booktitle -%}{%- assign venue = entry.booktitle | prepend: '<em>' | append: '</em>' -%}
+{%- elsif entry.school -%}{%- assign venue = entry.school | prepend: '<em>' | append: '</em>' -%}
+{%- elsif arxiv_id -%}{%- assign venue = arxiv_id | prepend: '<em>arXiv:' | append: '</em>' -%}
+{%- endif -%}
+{%- if entry.volume -%}{%- assign venue = venue | append: ' <b>' | append: entry.volume | append: '</b>' -%}{%- endif -%}
+{%- if entry.pages -%}{%- assign pages = entry.pages | replace: '--', '–' -%}{%- assign venue = venue | append: ', ' | append: pages -%}{%- endif -%}
+{%- if entry.year -%}{%- assign venue = venue | append: ' (' | append: entry.year | append: ')' -%}{%- endif -%}
+
+{%- assign web = entry.url | default: entry.html | default: entry.website -%}
+{%- if web == nil and entry.doi -%}
+  {%- assign web = entry.doi | remove: 'https://doi.org/' | prepend: 'https://doi.org/' -%}
+{%- endif -%}
+{%- if web == nil and arxiv_id -%}{%- assign web = arxiv_id | prepend: 'https://arxiv.org/abs/' -%}{%- endif -%}
+
+<div class="pub-wrap" id="{{ entry.key }}">
+<div class="pub">
+  <div class="pub-ref">
+    <span class="author">{{ authors | strip }}.</span>
+    <span class="title">{{ entry.title }}.</span>
+    <span class="periodical">{{ venue | strip }}.</span>
+    {%- if entry.note %} <span class="note">{{ entry.note }}</span>{%- endif %}
+  </div>
+  <div class="links">
+    {%- if entry.abstract %}<a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>{%- endif %}
+    <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
+    {%- if web %}<a href="{{ web }}" class="btn btn-sm z-depth-0" role="button">Web</a>{%- endif %}
+    {%- if arxiv_id and web != nil and web contains 'arxiv.org' %}{% else %}{%- if arxiv_id %}<a href="https://arxiv.org/abs/{{ arxiv_id }}" class="btn btn-sm z-depth-0" role="button">arXiv</a>{%- endif %}{% endif %}
+    {%- if entry.code %}<a href="{{ entry.code }}" class="btn btn-sm z-depth-0" role="button">Code</a>{%- endif %}
+    {%- if entry.pdf %}<a href="{% if entry.pdf contains '://' %}{{ entry.pdf }}{% else %}{{ entry.pdf | prepend: '/assets/pdf/' | relative_url }}{% endif %}" class="btn btn-sm z-depth-0" role="button">PDF</a>{%- endif %}
+    {%- if entry.supp %}<a href="{% if entry.supp contains '://' %}{{ entry.supp }}{% else %}{{ entry.supp | prepend: '/assets/pdf/' | relative_url }}{% endif %}" class="btn btn-sm z-depth-0" role="button">Supp</a>{%- endif %}
+    {%- if entry.slides %}<a href="{% if entry.slides contains '://' %}{{ entry.slides }}{% else %}{{ entry.slides | prepend: '/assets/pdf/' | relative_url }}{% endif %}" class="btn btn-sm z-depth-0" role="button">Slides</a>{%- endif %}
+  </div>
+</div>
+{% if entry.abstract -%}
+<div class="abstract hidden"><p>{{ entry.abstract }}</p></div>
+{%- endif %}
+<div class="bibtex hidden">
+  {% highlight bibtex %}{{ entry.bibtex | hideCustomBibtex }}{% endhighlight %}
+</div>
+</div>

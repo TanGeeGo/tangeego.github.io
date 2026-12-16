@@ -1,0 +1,5 @@
+# Optional per-venue badge link/color for the publications list, keyed by the bib `abbr` field.
+# Example:
+# "Nature":
+#   url: https://www.nature.com/
+#   color: "#c00000"

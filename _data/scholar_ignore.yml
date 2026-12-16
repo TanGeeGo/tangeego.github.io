@@ -1,0 +1,16 @@
+# Used by scripts/scholar_sync.py (weekly Google Scholar -> papers.bib sync).
+# Papers matching anything below are NOT added to the publications page.
+# Removing an already-synced paper: delete it from papers.bib AND add its title here,
+# otherwise the next sync will add it again.
+
+# Skip papers whose Scholar venue contains any of these (case-insensitive):
+# conference talks / abstracts that duplicate a journal paper.
+venues:
+  - "CLEO:"
+  - "Emerging Topics in Artificial Intelligence"
+  - "AI and Optical Data Sciences"
+
+# Skip these exact titles (fuzzy matched): preprints later published under another title, etc.
+titles:
+  - "CircleFlow: Flow-Guided Camera Blur Estimation using a Circle Grid Target"  # arXiv of the OLT 2027 paper
+  - "Lying mirror"  # arXiv of "Lying mirror using structured surfaces" (Nat. Commun.)

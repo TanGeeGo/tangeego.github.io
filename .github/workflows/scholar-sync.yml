@@ -1,0 +1,43 @@
+name: scholar-sync
+
+# Weekly: add new Google Scholar papers to _bibliography/papers.bib, commit, redeploy.
+# Run it by hand from the Actions tab ("Run workflow") any time.
+on:
+  schedule:
+    - cron: "17 8 * * 1" # Mondays 08:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write # to start the deploy workflow after committing
+
+concurrency:
+  group: scholar-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync from Google Scholar
+        id: sync
+        run: python3 scripts/scholar_sync.py
+
+      - name: Commit and redeploy
+        if: steps.sync.outputs.changed != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add _bibliography/papers.bib
+          git commit -m "Sync publications from Google Scholar (${{ steps.sync.outputs.added }} new)"
+          git push
+          # pushes made with GITHUB_TOKEN don't trigger other workflows, so start deploy explicitly
+          gh workflow run deploy.yml --ref "${GITHUB_REF_NAME}"

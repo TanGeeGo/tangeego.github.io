@@ -1,0 +1,87 @@
+# Generated photo list for the gallery page (_pages/gallery.md).
+# full: original image, thumb: 640px preview; w/h = full-size dimensions;
+# location: shown under the photo in the viewer (leave out if unknown).
+landscape:
+  title: Landscape
+  description: records in the travels
+  photos:
+    - { full: assets/img/landscape/DSC08048.jpg, thumb: assets/img/landscape/thumbs/DSC08048.jpg, w: 1600, h: 1066 }
+    - { full: assets/img/landscape/DSC08046.jpg, thumb: assets/img/landscape/thumbs/DSC08046.jpg, w: 1600, h: 1066 }
+    - { full: assets/img/landscape/DSC08049.jpg, thumb: assets/img/landscape/thumbs/DSC08049.jpg, w: 1600, h: 1066 }
+    - { full: assets/img/landscape/DSC01.jpg, thumb: assets/img/landscape/thumbs/DSC01.jpg, w: 1600, h: 1066 }
+    - { full: assets/img/landscape/DSC04.jpg, thumb: assets/img/landscape/thumbs/DSC04.jpg, w: 1600, h: 1066 }
+    - { full: assets/img/landscape/DSC07.jpg, thumb: assets/img/landscape/thumbs/DSC07.jpg, w: 1200, h: 1600 }
+    - { full: assets/img/landscape/DSC03.jpg, thumb: assets/img/landscape/thumbs/DSC03.jpg, w: 1200, h: 1600 }
+    - { full: assets/img/landscape/DSC08051.jpg, thumb: assets/img/landscape/thumbs/DSC08051.jpg, w: 1200, h: 1600 }
+    - { full: assets/img/landscape/DSC08.jpg, thumb: assets/img/landscape/thumbs/DSC08.jpg, w: 1600, h: 1064 }
+    - { full: assets/img/landscape/DSC08052.jpg, thumb: assets/img/landscape/thumbs/DSC08052.jpg, w: 1600, h: 1066 }
+    - { full: assets/img/landscape/thegetty.jpg, thumb: assets/img/landscape/thumbs/thegetty.jpg, w: 1600, h: 1200, location: "Getty Center, Los Angeles, California" }
+    - { full: assets/img/landscape/yellowstone_1.jpg, thumb: assets/img/landscape/thumbs/yellowstone_1.jpg, w: 1600, h: 1200, location: "Yellowstone National Park, Wyoming" }
+    - { full: assets/img/landscape/grandteton_2.jpg, thumb: assets/img/landscape/thumbs/grandteton_2.jpg, w: 1600, h: 1200, location: "Grand Teton National Park, Wyoming" }
+    - { full: assets/img/landscape/grandteton_1.jpg, thumb: assets/img/landscape/thumbs/grandteton_1.jpg, w: 1600, h: 1200, location: "Grand Teton National Park, Wyoming" }
+    - { full: assets/img/landscape/grandteton_3.jpg, thumb: assets/img/landscape/thumbs/grandteton_3.jpg, w: 1600, h: 1200, location: "Grand Teton National Park, Wyoming" }
+    - { full: assets/img/landscape/yellowstone_7.jpg, thumb: assets/img/landscape/thumbs/yellowstone_7.jpg, w: 1200, h: 1600, location: "Yellowstone National Park, Wyoming" }
+    - { full: assets/img/landscape/yellowstone_8.jpg, thumb: assets/img/landscape/thumbs/yellowstone_8.jpg, w: 1200, h: 1600, location: "Yellowstone National Park, Wyoming" }
+    - { full: assets/img/landscape/yellowstone_4.jpg, thumb: assets/img/landscape/thumbs/yellowstone_4.jpg, w: 1600, h: 1200, location: "Yellowstone National Park, Wyoming" }
+    - { full: assets/img/landscape/yellowstone_9.jpg, thumb: assets/img/landscape/thumbs/yellowstone_9.jpg, w: 1600, h: 1200, location: "Yellowstone National Park, Wyoming" }
+    - { full: assets/img/landscape/yellowstone_12.jpg, thumb: assets/img/landscape/thumbs/yellowstone_12.jpg, w: 1600, h: 1200, location: "Yellowstone National Park, Wyoming" }
+    - { full: assets/img/landscape/grandteton_5.jpg, thumb: assets/img/landscape/thumbs/grandteton_5.jpg, w: 1200, h: 1600, location: "Grand Teton National Park, Wyoming" }
+    - { full: assets/img/landscape/yellowstone_5.jpg, thumb: assets/img/landscape/thumbs/yellowstone_5.jpg, w: 1600, h: 1009, location: "Yellowstone National Park, Wyoming" }
+    - { full: assets/img/landscape/yellowstone_10.jpg, thumb: assets/img/landscape/thumbs/yellowstone_10.jpg, w: 1200, h: 1600, location: "Yellowstone National Park, Wyoming" }
+    - { full: assets/img/landscape/yellowstone_11.jpg, thumb: assets/img/landscape/thumbs/yellowstone_11.jpg, w: 1200, h: 1600, location: "Yellowstone National Park, Wyoming" }
+    - { full: assets/img/landscape/yosemite_1.jpg, thumb: assets/img/landscape/thumbs/yosemite_1.jpg, w: 1200, h: 1600, location: "Yosemite National Park, California" }
+    - { full: assets/img/landscape/yosemite_2.jpg, thumb: assets/img/landscape/thumbs/yosemite_2.jpg, w: 1200, h: 1600, location: "Half Dome, Yosemite National Park, California" }
+    - { full: assets/img/landscape/yosemite_3.jpg, thumb: assets/img/landscape/thumbs/yosemite_3.jpg, w: 1200, h: 1600, location: "Yosemite National Park, California" }
+    - { full: assets/img/landscape/lingyanggu_1.jpg, thumb: assets/img/landscape/thumbs/lingyanggu_1.jpg, w: 868, h: 1154, location: "Antelope Canyon, Arizona" }
+    - { full: assets/img/landscape/lingyanggu_2.jpg, thumb: assets/img/landscape/thumbs/lingyanggu_2.jpg, w: 1080, h: 1440, location: "Horseshoe Bend, Arizona" }
+    - { full: assets/img/landscape/sandiego.jpg, thumb: assets/img/landscape/thumbs/sandiego.jpg, w: 1200, h: 1600, location: "Scripps Pier, San Diego, California" }
+    - { full: assets/img/landscape/lasvegas_2.jpg, thumb: assets/img/landscape/thumbs/lasvegas_2.jpg, w: 1440, h: 1080, location: "Las Vegas, Nevada" }
+    - { full: assets/img/landscape/arch_1.jpg, thumb: assets/img/landscape/thumbs/arch_1.jpg, w: 1600, h: 1200, location: "Arches National Park, Utah" }
+    - { full: assets/img/landscape/arch_2.jpg, thumb: assets/img/landscape/thumbs/arch_2.jpg, w: 1600, h: 1200, location: "Arches National Park, Utah" }
+    - { full: assets/img/landscape/arch_3.jpg, thumb: assets/img/landscape/thumbs/arch_3.jpg, w: 1600, h: 1200, location: "Mesa Arch, Canyonlands National Park, Utah" }
+    - { full: assets/img/landscape/arch_4.jpg, thumb: assets/img/landscape/thumbs/arch_4.jpg, w: 1600, h: 1200 }
+    - { full: assets/img/landscape/arch_5.jpg, thumb: assets/img/landscape/thumbs/arch_5.jpg, w: 1280, h: 1370 }
+    - { full: assets/img/landscape/zion_1.jpg, thumb: assets/img/landscape/thumbs/zion_1.jpg, w: 1600, h: 1200, location: "Zion National Park, Utah" }
+    - { full: assets/img/landscape/zion_2.jpg, thumb: assets/img/landscape/thumbs/zion_2.jpg, w: 1200, h: 1600, location: "Zion National Park, Utah" }
+    - { full: assets/img/landscape/sequoia_1.jpg, thumb: assets/img/landscape/thumbs/sequoia_1.jpg, w: 1200, h: 1600, location: "Sequoia National Park, California" }
+    - { full: assets/img/landscape/glacia_1.jpg, thumb: assets/img/landscape/thumbs/glacia_1.jpg, w: 1600, h: 1200, location: "Glacier National Park, Montana" }
+    - { full: assets/img/landscape/glacia_2.jpg, thumb: assets/img/landscape/thumbs/glacia_2.jpg, w: 1600, h: 1200, location: "Glacier National Park, Montana" }
+    - { full: assets/img/landscape/glacia_3.jpg, thumb: assets/img/landscape/thumbs/glacia_3.jpg, w: 1600, h: 1200, location: "Glacier National Park, Montana" }
+    - { full: assets/img/landscape/glacia_4.jpg, thumb: assets/img/landscape/thumbs/glacia_4.jpg, w: 1600, h: 1200, location: "Glacier National Park, Montana" }
+    - { full: assets/img/landscape/glacia_8.jpg, thumb: assets/img/landscape/thumbs/glacia_8.jpg, w: 1600, h: 740, location: "Glacier National Park, Montana" }
+    - { full: assets/img/landscape/glacia_9.jpg, thumb: assets/img/landscape/thumbs/glacia_9.jpg, w: 1276, h: 1276, location: "Glacier National Park, Montana" }
+    - { full: assets/img/landscape/glacia_10.jpg, thumb: assets/img/landscape/thumbs/glacia_10.jpg, w: 1194, h: 1199, location: "Glacier National Park, Montana" }
+    - { full: assets/img/landscape/grandcanyon.jpg, thumb: assets/img/landscape/thumbs/grandcanyon.jpg, w: 1280, h: 1280, location: "Grand Canyon National Park, Arizona" }
+    - { full: assets/img/landscape/kingscanyon.jpg, thumb: assets/img/landscape/thumbs/kingscanyon.jpg, w: 1200, h: 1600, location: "Kings Canyon National Park, California" }
+    - { full: assets/img/landscape/chinohill.jpg, thumb: assets/img/landscape/thumbs/chinohill.jpg, w: 1200, h: 1600, location: "Chino Hills, California" }
+    - { full: assets/img/landscape/sedona_1.jpg, thumb: assets/img/landscape/thumbs/sedona_1.jpg, w: 1600, h: 1200, location: "Sedona, Arizona" }
+    - { full: assets/img/landscape/phenix.jpg, thumb: assets/img/landscape/thumbs/phenix.jpg, w: 1280, h: 960, location: "Phoenix, Arizona" }
+    - { full: assets/img/landscape/petrifiedforest_1.jpg, thumb: assets/img/landscape/thumbs/petrifiedforest_1.jpg, w: 1600, h: 1200, location: "Petrified Forest National Park, Arizona" }
+    - { full: assets/img/landscape/petrifiedforest.jpg, thumb: assets/img/landscape/thumbs/petrifiedforest.jpg, w: 1200, h: 1600, location: "Petrified Forest National Park, Arizona" }
+    - { full: assets/img/landscape/grifith.jpg, thumb: assets/img/landscape/thumbs/grifith.jpg, w: 1706, h: 1279, location: "Griffith Observatory, Los Angeles, California" }
+people:
+  title: People
+  description: people in my life
+  photos:
+    - { full: assets/img/people/04.jpg, thumb: assets/img/people/thumbs/04.jpg, w: 1600, h: 1057 }
+    - { full: assets/img/people/03.jpg, thumb: assets/img/people/thumbs/03.jpg, w: 1600, h: 1066 }
+    - { full: assets/img/people/01.jpg, thumb: assets/img/people/thumbs/01.jpg, w: 1600, h: 1066 }
+    - { full: assets/img/people/02.jpg, thumb: assets/img/people/thumbs/02.jpg, w: 1600, h: 1066 }
+    - { full: assets/img/people/05.jpg, thumb: assets/img/people/thumbs/05.jpg, w: 1600, h: 1067 }
+    - { full: assets/img/people/06.jpg, thumb: assets/img/people/thumbs/06.jpg, w: 1067, h: 1600 }
+    - { full: assets/img/people/07.jpg, thumb: assets/img/people/thumbs/07.jpg, w: 1067, h: 1600 }
+    - { full: assets/img/people/08.jpg, thumb: assets/img/people/thumbs/08.jpg, w: 1067, h: 1600 }
+    - { full: assets/img/people/people_1.jpg, thumb: assets/img/people/thumbs/people_1.jpg, w: 1600, h: 1200 }
+    - { full: assets/img/people/wz_zhaoqiang.jpg, thumb: assets/img/people/thumbs/wz_zhaoqiang.jpg, w: 1601, h: 1225 }
+    - { full: assets/img/people/grandteton_6.jpg, thumb: assets/img/people/thumbs/grandteton_6.jpg, w: 1280, h: 1555, location: "Grand Teton National Park, Wyoming" }
+    - { full: assets/img/people/grandteton_7.jpg, thumb: assets/img/people/thumbs/grandteton_7.jpg, w: 1498, h: 1280, location: "Grand Teton National Park, Wyoming" }
+    - { full: assets/img/people/yosemite.jpg, thumb: assets/img/people/thumbs/yosemite.jpg, w: 1600, h: 1200, location: "Yosemite National Park, California" }
+    - { full: assets/img/people/glacier.jpg, thumb: assets/img/people/thumbs/glacier.jpg, w: 1600, h: 1200, location: "Glacier National Park, Montana" }
+    - { full: assets/img/people/arch.jpg, thumb: assets/img/people/thumbs/arch.jpg, w: 1236, h: 1600, location: "Delicate Arch, Arches National Park, Utah" }
+    - { full: assets/img/people/landscape.jpg, thumb: assets/img/people/thumbs/landscape.jpg, w: 1600, h: 994 }
+    - { full: assets/img/people/sequoia.jpg, thumb: assets/img/people/thumbs/sequoia.jpg, w: 1600, h: 1200, location: "Tunnel Log, Sequoia National Park, California" }
+    - { full: assets/img/people/glacia.jpg, thumb: assets/img/people/thumbs/glacia.jpg, w: 1280, h: 987, location: "Glacier National Park, Montana" }
+    - { full: assets/img/people/glacia_haven.jpg, thumb: assets/img/people/thumbs/glacia_haven.jpg, w: 1600, h: 1200, location: "Hidden Lake, Glacier National Park, Montana" }
+    - { full: assets/img/people/09.jpg, thumb: assets/img/people/thumbs/09.jpg, w: 800, h: 1600 }
+    - { full: assets/img/people/10.jpg, thumb: assets/img/people/thumbs/10.jpg, w: 1200, h: 1600 }
+    - { full: assets/img/people/11.jpg, thumb: assets/img/people/thumbs/11.jpg, w: 512, h: 512 }
