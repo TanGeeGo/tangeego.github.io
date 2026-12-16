@@ -5,16 +5,16 @@ landscape:
   title: Landscape
   description: records in the travels
   photos:
-    - { full: assets/img/landscape/DSC08048.jpg, thumb: assets/img/landscape/thumbs/DSC08048.jpg, w: 1600, h: 1066 }
-    - { full: assets/img/landscape/DSC08046.jpg, thumb: assets/img/landscape/thumbs/DSC08046.jpg, w: 1600, h: 1066 }
-    - { full: assets/img/landscape/DSC08049.jpg, thumb: assets/img/landscape/thumbs/DSC08049.jpg, w: 1600, h: 1066 }
-    - { full: assets/img/landscape/DSC01.jpg, thumb: assets/img/landscape/thumbs/DSC01.jpg, w: 1600, h: 1066 }
-    - { full: assets/img/landscape/DSC04.jpg, thumb: assets/img/landscape/thumbs/DSC04.jpg, w: 1600, h: 1066 }
-    - { full: assets/img/landscape/DSC07.jpg, thumb: assets/img/landscape/thumbs/DSC07.jpg, w: 1200, h: 1600 }
-    - { full: assets/img/landscape/DSC03.jpg, thumb: assets/img/landscape/thumbs/DSC03.jpg, w: 1200, h: 1600 }
-    - { full: assets/img/landscape/DSC08051.jpg, thumb: assets/img/landscape/thumbs/DSC08051.jpg, w: 1200, h: 1600 }
-    - { full: assets/img/landscape/DSC08.jpg, thumb: assets/img/landscape/thumbs/DSC08.jpg, w: 1600, h: 1064 }
-    - { full: assets/img/landscape/DSC08052.jpg, thumb: assets/img/landscape/thumbs/DSC08052.jpg, w: 1600, h: 1066 }
+    - { full: assets/img/landscape/DSC08048.jpg, thumb: assets/img/landscape/thumbs/DSC08048.jpg, w: 1600, h: 1066, location: "Pamir Plateau, Xinjiang, China" }
+    - { full: assets/img/landscape/DSC08046.jpg, thumb: assets/img/landscape/thumbs/DSC08046.jpg, w: 1600, h: 1066, location: "Pamir Plateau, Xinjiang, China" }
+    - { full: assets/img/landscape/DSC08049.jpg, thumb: assets/img/landscape/thumbs/DSC08049.jpg, w: 1600, h: 1066, location: "Pamir Plateau, Xinjiang, China" }
+    - { full: assets/img/landscape/DSC01.jpg, thumb: assets/img/landscape/thumbs/DSC01.jpg, w: 1600, h: 1066, location: "Pamir Plateau, Xinjiang, China" }
+    - { full: assets/img/landscape/DSC04.jpg, thumb: assets/img/landscape/thumbs/DSC04.jpg, w: 1600, h: 1066, location: "Pamir Plateau, Xinjiang, China" }
+    - { full: assets/img/landscape/DSC07.jpg, thumb: assets/img/landscape/thumbs/DSC07.jpg, w: 1200, h: 1600, location: "Wenzhou, Zhejiang, China" }
+    - { full: assets/img/landscape/DSC03.jpg, thumb: assets/img/landscape/thumbs/DSC03.jpg, w: 1200, h: 1600, location: "Pamir Plateau, Xinjiang, China" }
+    - { full: assets/img/landscape/DSC08051.jpg, thumb: assets/img/landscape/thumbs/DSC08051.jpg, w: 1200, h: 1600, location: "Pamir Plateau, Xinjiang, China" }
+    - { full: assets/img/landscape/DSC08.jpg, thumb: assets/img/landscape/thumbs/DSC08.jpg, w: 1600, h: 1064, location: "Wenzhou, Zhejiang, China" }
+    - { full: assets/img/landscape/DSC08052.jpg, thumb: assets/img/landscape/thumbs/DSC08052.jpg, w: 1600, h: 1066, location: "Pamir Plateau, Xinjiang, China" }
     - { full: assets/img/landscape/thegetty.jpg, thumb: assets/img/landscape/thumbs/thegetty.jpg, w: 1600, h: 1200, location: "Getty Center, Los Angeles, California" }
     - { full: assets/img/landscape/yellowstone_1.jpg, thumb: assets/img/landscape/thumbs/yellowstone_1.jpg, w: 1600, h: 1200, location: "Yellowstone National Park, Wyoming" }
     - { full: assets/img/landscape/grandteton_2.jpg, thumb: assets/img/landscape/thumbs/grandteton_2.jpg, w: 1600, h: 1200, location: "Grand Teton National Park, Wyoming" }

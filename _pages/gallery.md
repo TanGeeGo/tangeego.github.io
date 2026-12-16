@@ -2,41 +2,46 @@
 layout: page
 title: gallery
 permalink: /gallery/
-description: photos from my travels and the people around me. Click a photo to view it.
+description: photos from my travels and the people around me.
 nav: true
 nav_order: 2
 ---
-<div class="gallery">
-{%- assign panels = "landscape,people" | split: "," -%}
-{%- for key in panels -%}
-  {%- assign sec = site.data.gallery[key] %}
-  <section class="gallery-panel" data-gallery="{{ key }}">
-    <header class="gallery-head">
-      <h2>{{ sec.title }}</h2>
-      <span class="gallery-meta">{{ sec.description }} · {{ sec.photos | size }} photos</span>
-    </header>
-    <div class="gallery-grid">
-      {%- for p in sec.photos %}
-      <a class="gallery-item" href="{{ p.full | relative_url }}" data-w="{{ p.w }}" data-h="{{ p.h }}"{% if p.location %} data-location="{{ p.location }}"{% endif %}>
-        <img src="{{ p.thumb | relative_url }}" width="640" height="{{ p.h | times: 640 | divided_by: p.w }}" loading="lazy" decoding="async" alt="{{ p.location | default: sec.title }}">
-      </a>
+{%- comment -%}
+Two cards; each shows its photos drifting by in three columns (pure CSS animation,
+paused for prefers-reduced-motion). Clicking a card opens that series' page.
+{%- endcomment -%}
+<div class="gallery-cards">
+{%- assign series = "landscape,people" | split: "," -%}
+{%- for key in series -%}
+  {%- assign sec = site.data.gallery[key] -%}
+  {%- assign total = sec.photos | size -%}
+  {%- assign step = total | divided_by: 18 -%}
+  {%- if step < 1 %}{% assign step = 1 %}{% endif %}
+  <a class="gallery-card" href="{{ '/gallery/' | append: key | append: '/' | relative_url }}" aria-label="Open {{ sec.title }} ({{ sec.photos | size }} photos)">
+    <div class="gallery-reel" aria-hidden="true">
+      {%- for c in (0..2) %}
+      <div class="reel-col reel-col-{{ c }}">
+        <div class="reel-track">
+          {%- for rep in (1..2) %}
+          {%- for p in sec.photos -%}
+            {%- assign i = forloop.index0 -%}
+            {%- assign pick = i | modulo: step -%}
+            {%- assign k = i | divided_by: step -%}
+            {%- assign col = k | modulo: 3 -%}
+            {%- if pick == 0 and col == c and k < 18 %}
+          <img src="{{ p.thumb | relative_url }}" width="640" height="{{ p.h | times: 640 | divided_by: p.w }}" alt="" decoding="async">
+            {%- endif -%}
+          {%- endfor %}
+          {%- endfor %}
+        </div>
+      </div>
       {%- endfor %}
     </div>
-  </section>
+    <div class="gallery-card-label">
+      <h2>{{ sec.title }}</h2>
+      <p>{{ sec.description }} · {{ sec.photos | size }} photos</p>
+      <span class="gallery-card-cta">View all <span aria-hidden="true">&rarr;</span></span>
+    </div>
+  </a>
 {%- endfor %}
 </div>
-
-<div class="lightbox" id="lightbox" hidden aria-modal="true" role="dialog" aria-label="Photo viewer">
-  <button class="lb-btn lb-close" aria-label="Close">&times;</button>
-  <button class="lb-btn lb-prev" aria-label="Previous photo">&#8249;</button>
-  <figure class="lb-figure">
-    <img class="lb-img" alt="">
-    <figcaption class="lb-caption">
-      <span class="lb-location"><i class="fa-solid fa-location-dot"></i> <span class="lb-place"></span></span>
-      <span class="lb-count"></span>
-    </figcaption>
-  </figure>
-  <button class="lb-btn lb-next" aria-label="Next photo">&#8250;</button>
-</div>
-
-<script defer src="{{ '/assets/js/gallery.js' | relative_url }}"></script>

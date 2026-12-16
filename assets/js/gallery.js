@@ -26,7 +26,7 @@
 
   function open(panel, i) {
     items = Array.from(panel.querySelectorAll(".gallery-item"));
-    title = panel.querySelector("h2").textContent;
+    title = panel.dataset.title || "";
     lastFocus = document.activeElement;
     box.hidden = false;
     document.body.classList.add("lb-lock");

@@ -1,0 +1,24 @@
+{%- comment -%} Masonry wall of one gallery series. Usage: {% include gallery_wall.html key="landscape" %} {%- endcomment -%}
+{%- assign sec = site.data.gallery[include.key] %}
+<p class="gallery-back"><a href="{{ '/gallery/' | relative_url }}">&larr; gallery</a> · {{ sec.photos | size }} photos · click a photo to view it</p>
+<section class="gallery-panel gallery-wall" data-title="{{ sec.title }}">
+  {%- for p in sec.photos %}
+  <a class="gallery-item" href="{{ p.full | relative_url }}"{% if p.location %} data-location="{{ p.location }}"{% endif %}>
+    <img src="{{ p.thumb | relative_url }}" width="640" height="{{ p.h | times: 640 | divided_by: p.w }}" loading="lazy" decoding="async" alt="{{ p.location | default: sec.title }}">
+  </a>
+  {%- endfor %}
+</section>
+
+<div class="lightbox" id="lightbox" hidden aria-modal="true" role="dialog" aria-label="Photo viewer">
+  <button class="lb-btn lb-close" aria-label="Close">&times;</button>
+  <button class="lb-btn lb-prev" aria-label="Previous photo">&#8249;</button>
+  <figure class="lb-figure">
+    <img class="lb-img" alt="">
+    <figcaption class="lb-caption">
+      <span class="lb-location"><i class="fa-solid fa-location-dot"></i> <span class="lb-place"></span></span>
+      <span class="lb-count"></span>
+    </figcaption>
+  </figure>
+  <button class="lb-btn lb-next" aria-label="Next photo">&#8250;</button>
+</div>
+<script defer src="{{ '/assets/js/gallery.js' | relative_url }}"></script>
