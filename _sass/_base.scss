@@ -1034,3 +1034,66 @@ nav[data-toggle="toc"] {
     background-color: var(--global-theme-color);
   }
 }
+
+// About page: intro text and photo in one row, bottoms aligned
+.about-intro {
+  display: flex;
+  gap: 2rem;
+  align-items: stretch;
+  margin-bottom: 1rem;
+
+  &.photo-left {
+    flex-direction: row-reverse;
+  }
+
+  .about-text {
+    flex: 1 1 auto;
+    min-width: 0;
+    font-size: 1.12rem;
+    line-height: 1.7;
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  .about-photo {
+    // no intrinsic height: the row height comes from the text only
+    position: relative;
+    flex: 0 0 30%;
+
+    img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 15%;
+    }
+  }
+
+  @media (max-width: 768px) {
+    flex-direction: column-reverse;
+    gap: 1.25rem;
+
+    &.photo-left {
+      flex-direction: column-reverse;
+    }
+
+    .about-text {
+      font-size: 1.02rem;
+    }
+
+    .about-photo {
+      position: static;
+      width: 65%;
+      max-width: 280px;
+      margin: 0 auto;
+
+      img {
+        position: static;
+        height: auto;
+      }
+    }
+  }
+}
