@@ -19,3 +19,4 @@ cv/*.fls
 cv/*.fdb_latexmk
 cv/*.xdv
 cv/*.pdf
+__pycache__/
