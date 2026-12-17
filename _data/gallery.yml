@@ -5,6 +5,13 @@ landscape:
   title: Landscape
   description: records in the travels
   photos:
+    - { full: assets/img/landscape/katmai_2.jpg, thumb: assets/img/landscape/thumbs/katmai_2.jpg, w: 1200, h: 1600, location: "Brooks Falls, Katmai National Park, Alaska" }
+    - { full: assets/img/landscape/katmai_1.jpg, thumb: assets/img/landscape/thumbs/katmai_1.jpg, w: 1600, h: 1200, location: "Brooks Camp, Katmai National Park, Alaska" }
+    - { full: assets/img/landscape/sanfrancisco_1.jpg, thumb: assets/img/landscape/thumbs/sanfrancisco_1.jpg, w: 1600, h: 1200, location: "Alamo Square, San Francisco, California" }
+    - { full: assets/img/landscape/newyork_3.jpg, thumb: assets/img/landscape/thumbs/newyork_3.jpg, w: 1200, h: 1600, location: "DUMBO, Brooklyn, New York" }
+    - { full: assets/img/landscape/newyork_2.jpg, thumb: assets/img/landscape/thumbs/newyork_2.jpg, w: 1600, h: 1238, location: "West Village, New York City" }
+    - { full: assets/img/landscape/newyork_1.jpg, thumb: assets/img/landscape/thumbs/newyork_1.jpg, w: 1200, h: 1600, location: "The High Line, New York City" }
+    - { full: assets/img/landscape/napa_1.jpg, thumb: assets/img/landscape/thumbs/napa_1.jpg, w: 1600, h: 1200, location: "St. Helena, Napa Valley, California" }
     - { full: assets/img/landscape/DSC08048.jpg, thumb: assets/img/landscape/thumbs/DSC08048.jpg, w: 1600, h: 1066, location: "Pamir Plateau, Xinjiang, China" }
     - { full: assets/img/landscape/DSC08046.jpg, thumb: assets/img/landscape/thumbs/DSC08046.jpg, w: 1600, h: 1066, location: "Pamir Plateau, Xinjiang, China" }
     - { full: assets/img/landscape/DSC08049.jpg, thumb: assets/img/landscape/thumbs/DSC08049.jpg, w: 1600, h: 1066, location: "Pamir Plateau, Xinjiang, China" }
@@ -63,6 +70,7 @@ people:
   title: People
   description: people in my life
   photos:
+    - { full: assets/img/people/sedona.jpg, thumb: assets/img/people/thumbs/sedona.jpg, w: 1600, h: 1200, location: "Sedona, Arizona" }
     - { full: assets/img/people/04.jpg, thumb: assets/img/people/thumbs/04.jpg, w: 1600, h: 1057 }
     - { full: assets/img/people/03.jpg, thumb: assets/img/people/thumbs/03.jpg, w: 1600, h: 1066 }
     - { full: assets/img/people/01.jpg, thumb: assets/img/people/thumbs/01.jpg, w: 1600, h: 1066 }
