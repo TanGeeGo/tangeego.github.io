@@ -1022,18 +1022,6 @@ nav[data-toggle="toc"] {
   }
 }
 
-// CV page: a single download button
-.cv-download .btn {
-  color: var(--global-theme-color);
-  border: 1px solid var(--global-theme-color);
-  box-shadow: none;
-  padding: 0.5rem 1.2rem;
-
-  &:hover {
-    color: var(--global-bg-color);
-    background-color: var(--global-theme-color);
-  }
-}
 
 // About page: intro text and photo in one row, bottoms aligned
 .about-intro {

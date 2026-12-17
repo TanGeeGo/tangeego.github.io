@@ -7,6 +7,7 @@ first_name: Shiqi
 middle_name: 
 last_name: Chen
 email: chensq0120@gmail.com
+cv_pdf: /assets/pdf/Chenshiqi_CV.pdf # compiled from cv/ on every deploy; shown as a CV icon with the social links
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
 footer_text: >
 keywords: computational photography, optics, deep-learning, artificial intelligence  # add your own keywords or leave empty
@@ -41,7 +42,7 @@ repo_trophies:
 # will use title and url fields
 # Take a look to https://github.com/jekyll/jekyll-feed for more customization
 
-rss_icon: true
+rss_icon: false
 
 # -----------------------------------------------------------------------------
 # Layout
@@ -73,7 +74,7 @@ twitter_username: # your Twitter handle
 mastodon_username: # your mastodon instance+username in the format instance.tld/@username
 linkedin_username: # your LinkedIn user name
 telegram_username: # your Telegram user name
-scholar_userid: gJCsz90AAAAJ&hl # your Google Scholar ID
+scholar_userid: gJCsz90AAAAJ # your Google Scholar ID
 semanticscholar_id: # your Semantic Scholar ID
 whatsapp_number: # your WhatsApp number (full phone number in international format. Omit any zeroes, brackets, or dashes when adding the phone number in international format.)
 orcid_id: 0000-0001-6396-1595 # your ORCID ID
