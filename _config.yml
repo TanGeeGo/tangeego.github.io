@@ -201,6 +201,7 @@ kramdown:
 include: ['_pages']
 exclude:
   - scripts
+  - cv
   - README.md
   - bin
   - Gemfile

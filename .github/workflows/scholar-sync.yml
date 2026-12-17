@@ -1,6 +1,7 @@
 name: scholar-sync
 
-# Weekly: add new Google Scholar papers to _bibliography/papers.bib, commit, redeploy.
+# Weekly: add new Google Scholar papers to _bibliography/papers.bib and the CV
+# (cv/resume/writing.tex), commit, redeploy (which recompiles the CV PDF).
 # Run it by hand from the Actions tab ("Run workflow") any time.
 on:
   schedule:
@@ -26,18 +27,21 @@ jobs:
           python-version: "3.12"
 
       - name: Sync from Google Scholar
-        id: sync
         run: python3 scripts/scholar_sync.py
 
+      - name: Add new papers to the CV
+        run: python3 scripts/cv_sync.py
+
       - name: Commit and redeploy
-        if: steps.sync.outputs.changed != '0'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          if git diff --quiet; then echo "Nothing new."; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add _bibliography/papers.bib
-          git commit -m "Sync publications from Google Scholar (${{ steps.sync.outputs.added }} new)"
+          git add _bibliography/papers.bib cv/resume/writing.tex
+          git commit -m "Sync publications from Google Scholar (website + CV)"
           git push
           # pushes made with GITHUB_TOKEN don't trigger other workflows, so start deploy explicitly
+          # (deploy recompiles the CV PDF with LaTeX)
           gh workflow run deploy.yml --ref "${GITHUB_REF_NAME}"

@@ -14,3 +14,7 @@ venues:
 titles:
   - "CircleFlow: Flow-Guided Camera Blur Estimation using a Circle Grid Target"  # arXiv of the OLT 2027 paper
   - "Lying mirror"  # arXiv of "Lying mirror using structured surfaces" (Nat. Commun.)
+
+# Papers that should NOT be added to the CV (cv/resume/writing.tex) by scripts/cv_sync.py.
+# arXiv / misc preprints are never added to the CV automatically.
+cv_titles:

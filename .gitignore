@@ -9,3 +9,13 @@ _site
 Gemfile.lock
 vendor
 
+
+# CV PDF is compiled from cv/ during deploy
+assets/pdf/Chenshiqi_CV.pdf
+cv/*.aux
+cv/*.log
+cv/*.out
+cv/*.fls
+cv/*.fdb_latexmk
+cv/*.xdv
+cv/*.pdf
